@@ -1,0 +1,25 @@
+# 浏览器配置（含登录态，绝对不要提交）
+browser-profile/
+edge-profile/
+
+# 运行产物
+shots/
+*.png
+*.jpg
+
+# 名单与进度（含个人游戏数据）
+npc*.json
+m1_done.json
+*_today.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 编辑器/系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
